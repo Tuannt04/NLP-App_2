@@ -1,0 +1,5 @@
+--- Performance Metrics ---
+Pipeline fitting duration: 5,86 seconds
+Data transformation duration: 1,76 seconds
+Actual vocabulary size (after preprocessing): 31355 unique terms
+HashingTF numFeatures set to: 20000
